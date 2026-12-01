@@ -3,6 +3,7 @@ import { Welcome } from "../welcome/welcome";
 import { Timeline } from "~/components/Timeline";
 import { motion, useScroll, useTransform } from "motion/react";
 import { ThreeDGallery } from "~/components/3dGallery";
+import { VideoCarousel } from "~/components/VideoCarousel";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -36,6 +37,7 @@ export default function Home() {
         <Welcome />
         <Timeline />
         <ThreeDGallery />
+        <VideoCarousel />
       </div>
     </div>
   );
