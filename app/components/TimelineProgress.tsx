@@ -59,11 +59,18 @@ export function TimelineProgress({
 
   // Leave enough room for both groups
   const lineHeight = Math.max(256, (total - 1) * spacing * 2 + circleSize);
+  const eventDuration = 1 / total;
+  const opacity = useTransform(
+    scrollYProgress,
+    [0, eventDuration * 0.5, 1 - eventDuration * 0.1, 1],
+    [0, 1, 1, 0],
+  );
 
   return (
-    <div
+    <motion.div
       className="absolute inset-y-0 left-6 z-10 flex items-center"
       aria-hidden="true"
+      style={{ opacity }}
     >
       <div className="relative w-6" style={{ height: lineHeight }}>
         <div
@@ -81,6 +88,6 @@ export function TimelineProgress({
           />
         ))}
       </div>
-    </div>
+    </motion.div>
   );
 }

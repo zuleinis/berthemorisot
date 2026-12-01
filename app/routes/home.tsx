@@ -2,6 +2,7 @@ import type { Route } from "./+types/home";
 import { Welcome } from "../welcome/welcome";
 import { Timeline } from "~/components/Timeline";
 import { motion, useScroll, useTransform } from "motion/react";
+import { ThreeDGallery } from "~/components/3dGallery";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -34,6 +35,7 @@ export default function Home() {
       <div className="relative z-10">
         <Welcome />
         <Timeline />
+        <ThreeDGallery />
       </div>
     </div>
   );
