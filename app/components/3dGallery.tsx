@@ -1,6 +1,6 @@
 export const ThreeDGallery = () => {
   return (
-    <section style={{ height: "300vh" }}>
+    <section style={{ height: "150vh" }}>
       <div
         style={{
           position: "sticky",
@@ -25,8 +25,6 @@ export const ThreeDGallery = () => {
             }}
             src="https://e.fliphtml5.com/berthemorisot/qezz/index.html"
             title="Berthe Morisot's First Impressionist Exhibition Paintings"
-            scrolling="no"
-            frameBorder="0"
             allowFullScreen={true}
           />
         </div>
