@@ -4,6 +4,7 @@ import { Timeline } from "~/components/Timeline";
 import { motion, useScroll, useTransform } from "motion/react";
 import { ThreeDGallery } from "~/components/3dGallery";
 import { VideoCarousel } from "~/components/VideoCarousel";
+import { NavBar } from "~/components/NavBar";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -33,7 +34,9 @@ export default function Home() {
         }}
       />
 
-      <div className="relative z-10">
+      <NavBar />
+
+      <main className="relative z-10">
         <Welcome />
         <h2 className="text-center text-3xl font-bold mb-4">Timeline</h2>
         <Timeline />
@@ -41,7 +44,7 @@ export default function Home() {
         <ThreeDGallery />
         <h2 className="text-center text-3xl font-bold mb-4">Video Carousel</h2>
         <VideoCarousel />
-      </div>
+      </main>
     </div>
   );
 }

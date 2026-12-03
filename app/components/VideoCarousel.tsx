@@ -19,7 +19,7 @@ export function VideoCarousel() {
   const video = videos[current];
 
   return (
-    <section className="mx-auto max-w-5xl px-6 py-16">
+    <section id="videos" className="mx-auto max-w-5xl px-6 py-16">
       <div className="overflow-hidden">
         <motion.div
           key={video.id}

@@ -55,6 +55,7 @@ export const Timeline = () => {
 
   return (
     <section
+      id="timeline"
       ref={sectionRef}
       style={{ height: `${(timelineEvents.length + 1) * 100}vh` }}
     >

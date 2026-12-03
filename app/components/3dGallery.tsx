@@ -1,6 +1,6 @@
 export const ThreeDGallery = () => {
   return (
-    <section style={{ height: "150vh" }}>
+    <section id="gallery" style={{ height: "150vh" }}>
       <div
         style={{
           position: "sticky",
