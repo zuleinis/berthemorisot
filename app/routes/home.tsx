@@ -25,13 +25,8 @@ export default function Home() {
     <div className="relative isolate text-slate-900">
       <motion.div
         aria-hidden="true"
-        className="pointer-events-none fixed inset-0 z-0"
-        style={{
-          backgroundImage:
-            "linear-gradient(to bottom, #F5DDD8, #FBF7EA, #F5DEC9)",
-          backgroundSize: "100% 200%",
-          backgroundPosition,
-        }}
+        className="impressionist-bg pointer-events-none fixed inset-0 z-0"
+        style={{ backgroundPosition }}
       />
 
       <NavBar />

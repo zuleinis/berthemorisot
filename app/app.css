@@ -29,3 +29,39 @@ h5,
 h6 {
   font-family: var(--font-heading);
 }
+
+.impressionist-bg {
+  background-color: #fdf3e3;
+  background-image:
+    radial-gradient(
+      ellipse 45% 35% at 15% 10%,
+      rgba(247, 178, 163, 0.65),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 40% 30% at 85% 20%,
+      rgba(252, 211, 140, 0.6),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 50% 35% at 30% 45%,
+      rgba(250, 218, 150, 0.55),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 45% 35% at 80% 55%,
+      rgba(244, 170, 140, 0.55),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 50% 40% at 20% 85%,
+      rgba(238, 170, 175, 0.55),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 45% 35% at 85% 90%,
+      rgba(250, 200, 150, 0.6),
+      transparent 70%
+    );
+  background-size: 100% 300%;
+}
