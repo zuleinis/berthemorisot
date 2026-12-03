@@ -13,10 +13,18 @@ import { TimelineProgress } from "./TimelineProgress";
 export const Timeline = () => {
   const sectionRef = useRef<HTMLElement>(null);
 
-  const { scrollYProgress } = useScroll({
+  const { scrollYProgress: sectionProgress } = useScroll({
     target: sectionRef,
-    offset: ["start start", "end end"],
+    offset: ["start end", "end end"],
   });
+
+  const total = timelineEvents.length;
+
+  const scrollYProgress = useTransform(
+    sectionProgress,
+    [0, 1 / (total + 1), 1],
+    [0, 0.5 / total, 1],
+  );
 
   const eventDuration = 1 / timelineEvents.length;
   const [activeImageIndex, setActiveImageIndex] = useState<number | null>(null);
@@ -47,6 +55,7 @@ export const Timeline = () => {
 
   return (
     <section
+      id="timeline"
       ref={sectionRef}
       style={{ height: `${(timelineEvents.length + 1) * 100}vh` }}
     >

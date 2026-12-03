@@ -6,6 +6,7 @@ export function Welcome() {
       </h1>
       <p className="mt-4 text-lg text-center">
         Learn about the first woman part of the impressionist movement and
+        <br />
         explore her artistic journey through her paintings and life story.
       </p>
       <p className="mt-4 text-center">By Zuleinis K. Ramos Lopez</p>

@@ -34,7 +34,7 @@ function ProgressCircle({
 
   return (
     <motion.div
-      className="absolute top-0 rounded-full bg-slate-700"
+      className="absolute top-0 rounded-full bg-[#7a1a3f]"
       style={{
         left: "calc(50% - 5px)",
         width: circleSize,
@@ -59,15 +59,22 @@ export function TimelineProgress({
 
   // Leave enough room for both groups
   const lineHeight = Math.max(256, (total - 1) * spacing * 2 + circleSize);
+  const eventDuration = 1 / total;
+  const opacity = useTransform(
+    scrollYProgress,
+    [0, eventDuration * 0.5, 1 - eventDuration * 0.1, 1],
+    [0, 1, 1, 0],
+  );
 
   return (
-    <div
+    <motion.div
       className="absolute inset-y-0 left-6 z-10 flex items-center"
       aria-hidden="true"
+      style={{ opacity }}
     >
       <div className="relative w-6" style={{ height: lineHeight }}>
         <div
-          className="absolute left-1/2 w-px -translate-x-1/2 bg-slate-400"
+          className="absolute left-1/2 w-px -translate-x-1/2 bg-[#7a1a3f]/50"
           style={{ top: circleSize / 2, bottom: circleSize / 2 }}
         />
 
@@ -81,6 +88,6 @@ export function TimelineProgress({
           />
         ))}
       </div>
-    </div>
+    </motion.div>
   );
 }
