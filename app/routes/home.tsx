@@ -33,11 +33,11 @@ export default function Home() {
 
       <main className="relative z-10">
         <Welcome />
-        <h2 className="text-center text-3xl font-bold mb-4">Timeline</h2>
+        <h2 className="text-center text-3xl font-bold mt-20">Timeline</h2>
         <Timeline />
-        <h2 className="text-center text-3xl font-bold mb-4">3D Gallery</h2>
+        <h2 className="text-center text-3xl font-bold mb-20">3D Gallery</h2>
         <ThreeDGallery />
-        <h2 className="text-center text-3xl font-bold mb-4">Video Carousel</h2>
+        <h2 className="text-center text-3xl font-bold my-20">Video Carousel</h2>
         <VideoCarousel />
       </main>
     </div>
