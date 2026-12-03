@@ -11,25 +11,41 @@ export const NavBar = () => {
       className="fixed left-1 top-1/2 z-20 flex -translate-y-1/2 flex-col gap-1"
     >
       <Tooltip title="Timeline" placement="right">
-        <IconButton component="a" href="#timeline" aria-label="Timeline">
+        <IconButton
+          color="primary"
+          component="a"
+          href="#timeline"
+          aria-label="Timeline"
+        >
           <ViewTimelineIcon />
         </IconButton>
       </Tooltip>
 
       <Tooltip title="3D Gallery" placement="right">
-        <IconButton component="a" href="#gallery" aria-label="3D Gallery">
+        <IconButton
+          color="primary"
+          component="a"
+          href="#gallery"
+          aria-label="3D Gallery"
+        >
           <ThreeDRotationIcon />
         </IconButton>
       </Tooltip>
 
       <Tooltip title="Videos" placement="right">
-        <IconButton component="a" href="#videos" aria-label="Videos">
+        <IconButton
+          color="primary"
+          component="a"
+          href="#videos"
+          aria-label="Videos"
+        >
           <VideoLibraryIcon />
         </IconButton>
       </Tooltip>
 
       <Tooltip title="Back to start" placement="right">
         <IconButton
+          color="primary"
           aria-label="Back to start"
           size="small"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}

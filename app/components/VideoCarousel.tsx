@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { motion } from "motion/react";
+import { Button } from "@mui/material";
 
 const videos = [
   { id: "1-5tnbp5s0I", title: "First video" },
@@ -38,25 +39,25 @@ export function VideoCarousel() {
       </div>
 
       <div className="mt-6 flex items-center justify-center gap-6">
-        <button
+        <Button
           type="button"
           onClick={() => showVideo(-1)}
           className="rounded border border-slate-700 px-4 py-2"
         >
           Previous
-        </button>
+        </Button>
 
         <span aria-live="polite">
           {current + 1} / {videos.length}
         </span>
 
-        <button
+        <Button
           type="button"
           onClick={() => showVideo(1)}
           className="rounded border border-slate-700 px-4 py-2"
         >
           Next
-        </button>
+        </Button>
       </div>
     </section>
   );
