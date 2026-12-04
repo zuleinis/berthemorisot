@@ -36,6 +36,12 @@ export default function Home() {
         <h2 className="text-center text-3xl font-bold mt-20">
           Learn about Morisot's career throughout the years
         </h2>
+        <p className="text-center">
+          <small>
+            Timeline information is based on Berthe Morisot's biography by Anne
+            Higonnet (1990).
+          </small>
+        </p>
         <Timeline />
         <h2 className="text-center text-3xl font-bold mb-20">
           Explore the works Morisot exhibited at the First Impressionist
