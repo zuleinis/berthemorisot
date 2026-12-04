@@ -3,9 +3,8 @@ import { motion } from "motion/react";
 import { Button } from "@mui/material";
 
 const videos = [
-  { id: "1-5tnbp5s0I", title: "First video" },
-  { id: "mgqAfsqkuTs", title: "Second video" },
-  { id: "Y-W8v_S6n34", title: "Third video" },
+  { id: "mgqAfsqkuTs", title: "Berthe Morisot, Young Woman Watering a Shrub" },
+  { id: "Y-W8v_S6n34", title: "Berthe Morisot, The Jetty, Isle of Wight" },
 ];
 
 export function VideoCarousel() {

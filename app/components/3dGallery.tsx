@@ -11,12 +11,7 @@ export const ThreeDGallery = () => {
           justifyContent: "center",
         }}
       >
-        <div
-          style={{
-            width: "100%",
-            height: "100vh",
-          }}
-        >
+        <div className="mx-auto h-full w-full max-w-5xl px-6">
           <iframe
             style={{
               border: "none",

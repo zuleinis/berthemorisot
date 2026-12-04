@@ -26,6 +26,12 @@ export const Timeline = () => {
     [0, 0.5 / total, 1],
   );
 
+  const timelineOpacity = useTransform(
+    sectionProgress,
+    [0, 0.06, 0.94, 1],
+    [0, 1, 1, 0],
+  );
+
   const eventDuration = 1 / timelineEvents.length;
   const [activeImageIndex, setActiveImageIndex] = useState<number | null>(null);
 
@@ -59,7 +65,10 @@ export const Timeline = () => {
       ref={sectionRef}
       style={{ height: `${(timelineEvents.length + 1) * 100}vh` }}
     >
-      <div className="sticky top-0 grid h-screen grid-cols-2 items-center">
+      <motion.div
+        className="sticky top-0 grid h-screen grid-cols-2 items-center"
+        style={{ opacity: timelineOpacity }}
+      >
         <motion.div
           className="relative h-screen w-full"
           style={{ scale: imageScale }}
@@ -90,7 +99,7 @@ export const Timeline = () => {
             />
           ))}
         </div>
-      </div>
+      </motion.div>
     </section>
   );
 };
