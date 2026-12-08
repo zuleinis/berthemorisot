@@ -68,6 +68,29 @@ export default function Home() {
           <VideoCarousel />
         </FadeSection>
       </main>
+      <footer
+        aria-labelledby="references-heading"
+        className="relative z-10 mx-auto max-w-5xl px-6 pb-16 pt-12"
+      >
+        <h2 id="references-heading" className="mb-6 text-center text-3xl font-bold">
+          References
+        </h2>
+        <ul className="space-y-4">
+          <li className="pl-8 -indent-8">
+            Higonnet, A. (1990). <em>Berthe Morisot.</em> Harper &amp; Row.
+          </li>
+          <li className="pl-8 -indent-8">
+            Société anonyme des artistes peintres, sculpteurs, graveurs. (1874).{" "}
+            <em>Catalogue : Première exposition</em> [First exhibition catalogue].{" "}
+            <a
+              href="https://gallica.bnf.fr/ark:/12148/bpt6k994614t/f18.item"
+              className="break-all underline"
+            >
+              https://gallica.bnf.fr/ark:/12148/bpt6k994614t/f18.item
+            </a>
+          </li>
+        </ul>
+      </footer>
     </div>
   );
 }
